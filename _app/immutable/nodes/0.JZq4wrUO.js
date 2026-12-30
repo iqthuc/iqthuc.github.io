@@ -1,0 +1,1 @@
+import{C as e,M as t,S as n,_ as r}from"../chunks/Ccb0masX.js";var i=Object.defineProperty,a=((e,t)=>{let n=Object.setPrototypeOf({},null);for(var r in e)i(n,r,{get:e[r],enumerable:!0});return i(n,Symbol.toStringTag,{value:`Module`}),Object.preventExtensions(n)})({prerender:()=>!0});function o(i,a){var o=e(),s=t(o);r(s,()=>a.children),n(i,o)}export{o as component,a as universal};
